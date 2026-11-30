@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — L. B. Moraes</title>
+<style>body{background:#0a0a0a;color:#fff;font-family:Arial,sans-serif;margin:0;padding:24px;line-height:1.6}main{max-width:760px;margin:auto}h1,h2{color:#D4AF37}.gold{border:1px solid #D4AF37;border-radius:14px;padding:16px;margin:16px 0}a{color:#D4AF37}.btn{border:1px solid #D4AF37;background:#0a0a0a;color:#D4AF37;padding:10px 18px;border-radius:999px;cursor:pointer;margin:4px;font-weight:bold}.btn.active{background:#D4AF37;color:#000}small{color:#bbb}</style></head>
+<body><main>
+<div style="text-align:right"><button class="btn lang active" onclick="setLang('en')">EN</button><button class="btn lang" onclick="setLang('pt')">PT</button><button class="btn lang" onclick="setLang('es')">ES</button></div>
+<h1 data-en="Privacy Policy" data-pt="Política de Privacidade" data-es="Política de Privacidad">Privacy Policy</h1>
+<p><small data-en="L. B. Moraes — Copywriter & Web Developer — Last updated: November 30, 2026" data-pt="L. B. Moraes — Redatora & Desenvolvedora Web — Última atualização: 30 de novembro de 2026" data-es="L. B. Moraes — Redactora & Desarrolladora Web — Última actualización: 30 de noviembre de 2026">L. B. Moraes — Copywriter & Web Developer — Last updated: November 30, 2026</small></p>
+
+<div class="gold"><h2 data-en="In short" data-pt="Resumindo" data-es="En resumen">In short</h2>
+<p data-en="This site does not collect your name. It does not use cookies, tracking, Analytics, or Pixel. It has no form and no database. It only redirects you to WhatsApp." data-pt="Este site não coleta o seu nome. Não usa cookies, rastreamento, Analytics ou Pixel. Não tem formulário nem banco de dados. Só redireciona você para o WhatsApp." data-es="Este sitio no recopila tu nombre. No usa cookies, rastreo, Analytics ni Pixel. No tiene formulario ni base de datos. Solo te redirige a WhatsApp.">This site does not collect your name. It does not use cookies, tracking, Analytics, or Pixel. It has no form and no database. It only redirects you to WhatsApp.</p></div>
+
+<h2 data-en="What we do not collect" data-pt="O que não coletamos" data-es="Lo que no recopilamos">What we do not collect</h2>
+<p data-en="No names. No cookies. No tracking. No Analytics. No Meta Pixel. No form data. No database." data-pt="Sem nomes. Sem cookies. Sem rastreamento. Sem Analytics. Sem Pixel da Meta. Sem dados de formulário. Sem banco de dados." data-es="Sin nombres. Sin cookies. Sin rastreo. Sin Analytics. Sin Pixel de Meta. Sin datos de formulario. Sin base de datos.">No names. No cookies. No tracking. No Analytics. No Meta Pixel. No form data. No database.</p>
+
+<h2 data-en="Cookie banner" data-pt="Banner de cookies" data-es="Banner de cookies">Cookie banner</h2>
+<p data-en="The banner appears only on your first visit. If you choose Accept or Refuse, your choice is saved in your own browser (localStorage, as cookieConsent) and the banner does not show again. Nothing is sent to us." data-pt="O banner aparece só na primeira visita. Se você escolher Aceitar ou Recusar, sua escolha fica salva no seu próprio navegador (localStorage, como cookieConsent) e o banner não aparece de novo. Nada é enviado para nós." data-es="El banner aparece solo en tu primera visita. Si eliges Aceptar o Rechazar, tu elección se guarda en tu propio navegador (localStorage, como cookieConsent) y el banner no vuelve a aparecer. No se nos envía nada.">The banner appears only on your first visit. If you choose Accept or Refuse, your choice is saved in your own browser (localStorage, as cookieConsent) and the banner does not show again. Nothing is sent to us.</p>
+
+<h2 data-en="WhatsApp" data-pt="WhatsApp" data-es="WhatsApp">WhatsApp</h2>
+<p data-en="When you tap the WhatsApp button, you leave this site and open WhatsApp. Anything you send there is handled by WhatsApp and by you, not collected by this site." data-pt="Quando você toca no botão do WhatsApp, você sai deste site e abre o WhatsApp. Tudo que você mandar lá é tratado pelo WhatsApp e por você, não é coletado por este site." data-es="Cuando tocas el botón de WhatsApp, sales de este sitio y abres WhatsApp. Todo lo que envíes allí lo maneja WhatsApp y tú, no lo recopila este sitio.">When you tap the WhatsApp button, you leave this site and open WhatsApp. Anything you send there is handled by WhatsApp and by you, not collected by this site.</p>
+
+<h2 data-en="Contact" data-pt="Contato" data-es="Contacto">Contact</h2>
+<p>WhatsApp: <a href="https://wa.me/5515920011491">+55 15 92001-1491</a><br>Email: <a href="mailto:redatorlb@proton.me">redatorlb@proton.me</a><br>LinkedIn: <a href="https://www.linkedin.com/in/l-b-moraes-14a3a1432/" target="_blank" rel="noopener">linkedin.com/in/l-b-moraes-14a3a1432</a></p>
+<p><a href="#" onclick="history.back();return false;" data-en="← Back to site" data-pt="← Voltar para o site" data-es="← Volver al sitio">← Back to site</a></p>
+</main>
+<script>
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>{e.textContent=e.dataset[l]});document.querySelectorAll('.lang').forEach(b=>b.classList.toggle('active',b.textContent.toLowerCase()===l));localStorage.setItem('siteLang',l)}
+var s=localStorage.getItem('siteLang'); if(s) setLang(s);
+</script></body></html>
